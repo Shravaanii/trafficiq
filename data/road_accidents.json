@@ -1,0 +1,1269 @@
+{
+ "year": 2024,
+ "source": "Road Accidents in India 2024, Transport Research Wing, Ministry of Road Transport and Highways",
+ "sourceUrl": "https://morth.gov.in/road-accident-in-india",
+ "trend": [
+  {
+   "year": 2005,
+   "accidents": 439255,
+   "fatalAccidents": 83491,
+   "deaths": 94968,
+   "injured": 465282,
+   "severity": 21.6
+  },
+  {
+   "year": 2006,
+   "accidents": 460920,
+   "fatalAccidents": 93917,
+   "deaths": 105749,
+   "injured": 496481,
+   "severity": 22.9
+  },
+  {
+   "year": 2007,
+   "accidents": 479216,
+   "fatalAccidents": 101161,
+   "deaths": 114444,
+   "injured": 513340,
+   "severity": 23.9
+  },
+  {
+   "year": 2008,
+   "accidents": 484704,
+   "fatalAccidents": 106591,
+   "deaths": 119860,
+   "injured": 523193,
+   "severity": 24.7
+  },
+  {
+   "year": 2009,
+   "accidents": 486384,
+   "fatalAccidents": 110993,
+   "deaths": 125660,
+   "injured": 515458,
+   "severity": 25.8
+  },
+  {
+   "year": 2010,
+   "accidents": 499628,
+   "fatalAccidents": 119558,
+   "deaths": 134513,
+   "injured": 527512,
+   "severity": 26.9
+  },
+  {
+   "year": 2011,
+   "accidents": 497686,
+   "fatalAccidents": 121618,
+   "deaths": 142485,
+   "injured": 511394,
+   "severity": 28.6
+  },
+  {
+   "year": 2012,
+   "accidents": 490383,
+   "fatalAccidents": 123093,
+   "deaths": 138258,
+   "injured": 509667,
+   "severity": 28.2
+  },
+  {
+   "year": 2013,
+   "accidents": 486476,
+   "fatalAccidents": 122589,
+   "deaths": 137572,
+   "injured": 494893,
+   "severity": 28.3
+  },
+  {
+   "year": 2014,
+   "accidents": 489400,
+   "fatalAccidents": 125828,
+   "deaths": 139671,
+   "injured": 493474,
+   "severity": 28.5
+  },
+  {
+   "year": 2015,
+   "accidents": 505770,
+   "fatalAccidents": 132138,
+   "deaths": 146555,
+   "injured": 503608,
+   "severity": 29.0
+  },
+  {
+   "year": 2016,
+   "accidents": 484756,
+   "fatalAccidents": 136459,
+   "deaths": 151192,
+   "injured": 497806,
+   "severity": 31.2
+  },
+  {
+   "year": 2017,
+   "accidents": 469242,
+   "fatalAccidents": 136952,
+   "deaths": 150003,
+   "injured": 467389,
+   "severity": 32.0
+  },
+  {
+   "year": 2018,
+   "accidents": 470403,
+   "fatalAccidents": 143738,
+   "deaths": 157593,
+   "injured": 464715,
+   "severity": 33.5
+  },
+  {
+   "year": 2019,
+   "accidents": 456959,
+   "fatalAccidents": 145332,
+   "deaths": 158984,
+   "injured": 449360,
+   "severity": 34.8
+  },
+  {
+   "year": 2020,
+   "accidents": 372181,
+   "fatalAccidents": 127307,
+   "deaths": 138383,
+   "injured": 346747,
+   "severity": 37.2
+  },
+  {
+   "year": 2021,
+   "accidents": 412432,
+   "fatalAccidents": 142163,
+   "deaths": 153972,
+   "injured": 384448,
+   "severity": 37.3
+  },
+  {
+   "year": 2022,
+   "accidents": 461312,
+   "fatalAccidents": 155781,
+   "deaths": 168491,
+   "injured": 443366,
+   "severity": 36.5
+  },
+  {
+   "year": 2023,
+   "accidents": 480583,
+   "fatalAccidents": 160509,
+   "deaths": 172890,
+   "injured": 462825,
+   "severity": 36.0
+  },
+  {
+   "year": 2024,
+   "accidents": 487707,
+   "fatalAccidents": 164378,
+   "deaths": 177175,
+   "injured": 471441,
+   "severity": 36.3
+  }
+ ],
+ "states": [
+  {
+   "name": "Andhra Pradesh",
+   "ut": false,
+   "accidents": 19557,
+   "accidentsPrev": 19949,
+   "deaths": 8346,
+   "deathsPrev": 8137,
+   "deathsByYear": {
+    "2020": 7039,
+    "2021": 8186,
+    "2022": 8293,
+    "2023": 8137,
+    "2024": 8346
+   }
+  },
+  {
+   "name": "Arunachal Pradesh",
+   "ut": false,
+   "accidents": 277,
+   "accidentsPrev": 287,
+   "deaths": 168,
+   "deathsPrev": 145,
+   "deathsByYear": {
+    "2020": 73,
+    "2021": 157,
+    "2022": 148,
+    "2023": 145,
+    "2024": 168
+   }
+  },
+  {
+   "name": "Assam",
+   "ut": false,
+   "accidents": 7848,
+   "accidentsPrev": 7421,
+   "deaths": 3351,
+   "deathsPrev": 3296,
+   "deathsByYear": {
+    "2020": 2629,
+    "2021": 3036,
+    "2022": 2994,
+    "2023": 3296,
+    "2024": 3351
+   }
+  },
+  {
+   "name": "Bihar",
+   "ut": false,
+   "accidents": 11610,
+   "accidentsPrev": 11014,
+   "deaths": 9347,
+   "deathsPrev": 8873,
+   "deathsByYear": {
+    "2020": 6699,
+    "2021": 7660,
+    "2022": 8898,
+    "2023": 8873,
+    "2024": 9347
+   }
+  },
+  {
+   "name": "Chhattisgarh",
+   "ut": false,
+   "accidents": 14857,
+   "accidentsPrev": 13468,
+   "deaths": 6945,
+   "deathsPrev": 6166,
+   "deathsByYear": {
+    "2020": 4606,
+    "2021": 5371,
+    "2022": 5834,
+    "2023": 6166,
+    "2024": 6945
+   }
+  },
+  {
+   "name": "Goa",
+   "ut": false,
+   "accidents": 2682,
+   "accidentsPrev": 2846,
+   "deaths": 286,
+   "deathsPrev": 290,
+   "deathsByYear": {
+    "2020": 223,
+    "2021": 226,
+    "2022": 271,
+    "2023": 290,
+    "2024": 286
+   }
+  },
+  {
+   "name": "Gujarat",
+   "ut": false,
+   "accidents": 15588,
+   "accidentsPrev": 16349,
+   "deaths": 7717,
+   "deathsPrev": 7854,
+   "deathsByYear": {
+    "2020": 6170,
+    "2021": 7452,
+    "2022": 7618,
+    "2023": 7854,
+    "2024": 7717
+   }
+  },
+  {
+   "name": "Haryana",
+   "ut": false,
+   "accidents": 9806,
+   "accidentsPrev": 10463,
+   "deaths": 4689,
+   "deathsPrev": 4968,
+   "deathsByYear": {
+    "2020": 4507,
+    "2021": 4706,
+    "2022": 4915,
+    "2023": 4968,
+    "2024": 4689
+   }
+  },
+  {
+   "name": "Himachal Pradesh",
+   "ut": false,
+   "accidents": 2156,
+   "accidentsPrev": 2253,
+   "deaths": 869,
+   "deathsPrev": 889,
+   "deathsByYear": {
+    "2020": 893,
+    "2021": 1052,
+    "2022": 1032,
+    "2023": 889,
+    "2024": 869
+   }
+  },
+  {
+   "name": "Jharkhand",
+   "ut": false,
+   "accidents": 5196,
+   "accidentsPrev": 5315,
+   "deaths": 4114,
+   "deathsPrev": 4173,
+   "deathsByYear": {
+    "2020": 3044,
+    "2021": 3513,
+    "2022": 3898,
+    "2023": 4173,
+    "2024": 4114
+   }
+  },
+  {
+   "name": "Karnataka",
+   "ut": false,
+   "accidents": 43062,
+   "accidentsPrev": 43440,
+   "deaths": 12390,
+   "deathsPrev": 12321,
+   "deathsByYear": {
+    "2020": 9760,
+    "2021": 10038,
+    "2022": 11702,
+    "2023": 12321,
+    "2024": 12390
+   }
+  },
+  {
+   "name": "Kerala",
+   "ut": false,
+   "accidents": 48834,
+   "accidentsPrev": 48091,
+   "deaths": 3880,
+   "deathsPrev": 4080,
+   "deathsByYear": {
+    "2020": 2979,
+    "2021": 3429,
+    "2022": 4317,
+    "2023": 4080,
+    "2024": 3880
+   }
+  },
+  {
+   "name": "Madhya Pradesh",
+   "ut": false,
+   "accidents": 56669,
+   "accidentsPrev": 55327,
+   "deaths": 14791,
+   "deathsPrev": 13798,
+   "deathsByYear": {
+    "2020": 11141,
+    "2021": 12057,
+    "2022": 13427,
+    "2023": 13798,
+    "2024": 14791
+   }
+  },
+  {
+   "name": "Maharashtra",
+   "ut": false,
+   "accidents": 36118,
+   "accidentsPrev": 35243,
+   "deaths": 15715,
+   "deathsPrev": 15366,
+   "deathsByYear": {
+    "2020": 11569,
+    "2021": 13528,
+    "2022": 15224,
+    "2023": 15366,
+    "2024": 15715
+   }
+  },
+  {
+   "name": "Manipur",
+   "ut": false,
+   "accidents": 299,
+   "accidentsPrev": 398,
+   "deaths": 72,
+   "deathsPrev": 73,
+   "deathsByYear": {
+    "2020": 127,
+    "2021": 110,
+    "2022": 127,
+    "2023": 73,
+    "2024": 72
+   }
+  },
+  {
+   "name": "Meghalaya",
+   "ut": false,
+   "accidents": 269,
+   "accidentsPrev": 223,
+   "deaths": 197,
+   "deathsPrev": 168,
+   "deathsByYear": {
+    "2020": 144,
+    "2021": 187,
+    "2022": 162,
+    "2023": 168,
+    "2024": 197
+   }
+  },
+  {
+   "name": "Mizoram",
+   "ut": false,
+   "accidents": 118,
+   "accidentsPrev": 106,
+   "deaths": 110,
+   "deathsPrev": 96,
+   "deathsByYear": {
+    "2020": 42,
+    "2021": 56,
+    "2022": 113,
+    "2023": 96,
+    "2024": 110
+   }
+  },
+  {
+   "name": "Nagaland",
+   "ut": false,
+   "accidents": 129,
+   "accidentsPrev": 303,
+   "deaths": 62,
+   "deathsPrev": 86,
+   "deathsByYear": {
+    "2020": 53,
+    "2021": 55,
+    "2022": 73,
+    "2023": 86,
+    "2024": 62
+   }
+  },
+  {
+   "name": "Odisha",
+   "ut": false,
+   "accidents": 12375,
+   "accidentsPrev": 11992,
+   "deaths": 6142,
+   "deathsPrev": 5739,
+   "deathsByYear": {
+    "2020": 4738,
+    "2021": 5081,
+    "2022": 5467,
+    "2023": 5739,
+    "2024": 6142
+   }
+  },
+  {
+   "name": "Punjab",
+   "ut": false,
+   "accidents": 6063,
+   "accidentsPrev": 6269,
+   "deaths": 4759,
+   "deathsPrev": 4829,
+   "deathsByYear": {
+    "2020": 3898,
+    "2021": 4589,
+    "2022": 4756,
+    "2023": 4829,
+    "2024": 4759
+   }
+  },
+  {
+   "name": "Rajasthan",
+   "ut": false,
+   "accidents": 24838,
+   "accidentsPrev": 24694,
+   "deaths": 11790,
+   "deathsPrev": 11762,
+   "deathsByYear": {
+    "2020": 9250,
+    "2021": 10043,
+    "2022": 11104,
+    "2023": 11762,
+    "2024": 11790
+   }
+  },
+  {
+   "name": "Sikkim",
+   "ut": false,
+   "accidents": 149,
+   "accidentsPrev": 182,
+   "deaths": 67,
+   "deathsPrev": 57,
+   "deathsByYear": {
+    "2020": 47,
+    "2021": 56,
+    "2022": 92,
+    "2023": 57,
+    "2024": 67
+   }
+  },
+  {
+   "name": "Tamil Nadu",
+   "ut": false,
+   "accidents": 67526,
+   "accidentsPrev": 67213,
+   "deaths": 18449,
+   "deathsPrev": 18347,
+   "deathsByYear": {
+    "2020": 14527,
+    "2021": 15384,
+    "2022": 17884,
+    "2023": 18347,
+    "2024": 18449
+   }
+  },
+  {
+   "name": "Telangana",
+   "ut": false,
+   "accidents": 25986,
+   "accidentsPrev": 22903,
+   "deaths": 7949,
+   "deathsPrev": 7660,
+   "deathsByYear": {
+    "2020": 6882,
+    "2021": 7557,
+    "2022": 7559,
+    "2023": 7660,
+    "2024": 7949
+   }
+  },
+  {
+   "name": "Tripura",
+   "ut": false,
+   "accidents": 578,
+   "accidentsPrev": 577,
+   "deaths": 226,
+   "deathsPrev": 261,
+   "deathsByYear": {
+    "2020": 192,
+    "2021": 194,
+    "2022": 241,
+    "2023": 261,
+    "2024": 226
+   }
+  },
+  {
+   "name": "Uttarakhand",
+   "ut": false,
+   "accidents": 1747,
+   "accidentsPrev": 1691,
+   "deaths": 1090,
+   "deathsPrev": 1054,
+   "deathsByYear": {
+    "2020": 674,
+    "2021": 820,
+    "2022": 1042,
+    "2023": 1054,
+    "2024": 1090
+   }
+  },
+  {
+   "name": "Uttar Pradesh",
+   "ut": false,
+   "accidents": 46052,
+   "accidentsPrev": 44534,
+   "deaths": 24118,
+   "deathsPrev": 23652,
+   "deathsByYear": {
+    "2020": 19149,
+    "2021": 21227,
+    "2022": 22595,
+    "2023": 23652,
+    "2024": 24118
+   }
+  },
+  {
+   "name": "West Bengal",
+   "ut": false,
+   "accidents": 13702,
+   "accidentsPrev": 13795,
+   "deaths": 6676,
+   "deathsPrev": 6027,
+   "deathsByYear": {
+    "2020": 5128,
+    "2021": 5800,
+    "2022": 6002,
+    "2023": 6027,
+    "2024": 6676
+   }
+  },
+  {
+   "name": "Andaman & Nicobar Islands",
+   "ut": true,
+   "accidents": 135,
+   "accidentsPrev": 143,
+   "deaths": 29,
+   "deathsPrev": 24,
+   "deathsByYear": {
+    "2020": 14,
+    "2021": 20,
+    "2022": 19,
+    "2023": 24,
+    "2024": 29
+   }
+  },
+  {
+   "name": "Chandigarh",
+   "ut": true,
+   "accidents": 169,
+   "accidentsPrev": 182,
+   "deaths": 75,
+   "deathsPrev": 67,
+   "deathsByYear": {
+    "2020": 53,
+    "2021": 96,
+    "2022": 83,
+    "2023": 67,
+    "2024": 75
+   }
+  },
+  {
+   "name": "Dadra & Nagar Haveli and Daman & Diu",
+   "ut": true,
+   "accidents": 152,
+   "accidentsPrev": 182,
+   "deaths": 95,
+   "deathsPrev": 74,
+   "deathsByYear": {
+    "2020": 64,
+    "2021": 76,
+    "2022": 90,
+    "2023": 74,
+    "2024": 95
+   }
+  },
+  {
+   "name": "Delhi",
+   "ut": true,
+   "accidents": 5657,
+   "accidentsPrev": 5834,
+   "deaths": 1551,
+   "deathsPrev": 1457,
+   "deathsByYear": {
+    "2020": 1196,
+    "2021": 1239,
+    "2022": 1461,
+    "2023": 1457,
+    "2024": 1551
+   }
+  },
+  {
+   "name": "Jammu & Kashmir",
+   "ut": true,
+   "accidents": 5808,
+   "accidentsPrev": 6298,
+   "deaths": 831,
+   "deathsPrev": 893,
+   "deathsByYear": {
+    "2020": 728,
+    "2021": 774,
+    "2022": 805,
+    "2023": 893,
+    "2024": 831
+   }
+  },
+  {
+   "name": "Ladakh",
+   "ut": true,
+   "accidents": 264,
+   "accidentsPrev": 289,
+   "deaths": 61,
+   "deathsPrev": 59,
+   "deathsByYear": {
+    "2020": null,
+    "2021": 56,
+    "2022": 62,
+    "2023": 59,
+    "2024": 61
+   }
+  },
+  {
+   "name": "Lakshadweep",
+   "ut": true,
+   "accidents": 0,
+   "accidentsPrev": 1,
+   "deaths": 0,
+   "deathsPrev": 0,
+   "deathsByYear": {
+    "2020": 0,
+    "2021": 1,
+    "2022": 2,
+    "2023": 0,
+    "2024": 0
+   }
+  },
+  {
+   "name": "Puducherry",
+   "ut": true,
+   "accidents": 1431,
+   "accidentsPrev": 1308,
+   "deaths": 218,
+   "deathsPrev": 149,
+   "deathsByYear": {
+    "2020": 145,
+    "2021": 140,
+    "2022": 181,
+    "2023": 149,
+    "2024": 218
+   }
+  }
+ ],
+ "cities": [
+  {
+   "name": "Agra",
+   "accidents": 1223,
+   "accidentsPrev": 1007,
+   "deaths": 586,
+   "deathsPrev": 499,
+   "deathRank": 6,
+   "injured": 984
+  },
+  {
+   "name": "Ahmedabad",
+   "accidents": 1586,
+   "accidentsPrev": 1767,
+   "deaths": 410,
+   "deathsPrev": 535,
+   "deathRank": 12,
+   "injured": 1269
+  },
+  {
+   "name": "Allahabad (Prayagraj)",
+   "accidents": 1246,
+   "accidentsPrev": 1297,
+   "deaths": 547,
+   "deathsPrev": 582,
+   "deathRank": 9,
+   "injured": 832
+  },
+  {
+   "name": "Amritsar",
+   "accidents": 111,
+   "accidentsPrev": 147,
+   "deaths": 78,
+   "deathsPrev": 110,
+   "deathRank": 48,
+   "injured": 57
+  },
+  {
+   "name": "Asansol Durgapur",
+   "accidents": 480,
+   "accidentsPrev": 500,
+   "deaths": 305,
+   "deathsPrev": 353,
+   "deathRank": 23,
+   "injured": 291
+  },
+  {
+   "name": "Aurangabad",
+   "accidents": 582,
+   "accidentsPrev": 619,
+   "deaths": 188,
+   "deathsPrev": 203,
+   "deathRank": 38,
+   "injured": 447
+  },
+  {
+   "name": "Bengaluru",
+   "accidents": 4769,
+   "accidentsPrev": 4974,
+   "deaths": 894,
+   "deathsPrev": 915,
+   "deathRank": 2,
+   "injured": 4022
+  },
+  {
+   "name": "Bhopal",
+   "accidents": 2900,
+   "accidentsPrev": 2906,
+   "deaths": 235,
+   "deathsPrev": 196,
+   "deathRank": 30,
+   "injured": 2223
+  },
+  {
+   "name": "Chandigarh",
+   "accidents": 169,
+   "accidentsPrev": 182,
+   "deaths": 75,
+   "deathsPrev": 67,
+   "deathRank": 49,
+   "injured": 133
+  },
+  {
+   "name": "Chennai",
+   "accidents": 3762,
+   "accidentsPrev": 3653,
+   "deaths": 542,
+   "deathsPrev": 503,
+   "deathRank": 10,
+   "injured": 3970
+  },
+  {
+   "name": "Coimbatore",
+   "accidents": 1176,
+   "accidentsPrev": 1161,
+   "deaths": 296,
+   "deathsPrev": 305,
+   "deathRank": 26,
+   "injured": 1052
+  },
+  {
+   "name": "Delhi",
+   "accidents": 5657,
+   "accidentsPrev": 5834,
+   "deaths": 1551,
+   "deathsPrev": 1457,
+   "deathRank": 1,
+   "injured": 5224
+  },
+  {
+   "name": "Dhanbad",
+   "accidents": 349,
+   "accidentsPrev": 435,
+   "deaths": 211,
+   "deathsPrev": 306,
+   "deathRank": 35,
+   "injured": 197
+  },
+  {
+   "name": "Faridabad",
+   "accidents": 592,
+   "accidentsPrev": 598,
+   "deaths": 232,
+   "deathsPrev": 269,
+   "deathRank": 32,
+   "injured": 468
+  },
+  {
+   "name": "Ghaziabad",
+   "accidents": 996,
+   "accidentsPrev": 991,
+   "deaths": 381,
+   "deathsPrev": 365,
+   "deathRank": 14,
+   "injured": 781
+  },
+  {
+   "name": "Gwalior",
+   "accidents": 2040,
+   "accidentsPrev": 2064,
+   "deaths": 351,
+   "deathsPrev": 344,
+   "deathRank": 17,
+   "injured": 1585
+  },
+  {
+   "name": "Hyderabad",
+   "accidents": 3785,
+   "accidentsPrev": 2943,
+   "deaths": 301,
+   "deathsPrev": 335,
+   "deathRank": 25,
+   "injured": 3393
+  },
+  {
+   "name": "Indore",
+   "accidents": 3488,
+   "accidentsPrev": 3566,
+   "deaths": 290,
+   "deathsPrev": 257,
+   "deathRank": 27,
+   "injured": 2606
+  },
+  {
+   "name": "Jabalpur",
+   "accidents": 3928,
+   "accidentsPrev": 4205,
+   "deaths": 589,
+   "deathsPrev": 545,
+   "deathRank": 5,
+   "injured": 4720
+  },
+  {
+   "name": "Jaipur",
+   "accidents": 3115,
+   "accidentsPrev": 2915,
+   "deaths": 860,
+   "deathsPrev": 849,
+   "deathRank": 3,
+   "injured": 2580
+  },
+  {
+   "name": "Jamshedpur",
+   "accidents": 348,
+   "accidentsPrev": 329,
+   "deaths": 236,
+   "deathsPrev": 218,
+   "deathRank": 29,
+   "injured": 217
+  },
+  {
+   "name": "Jodhpur",
+   "accidents": 750,
+   "accidentsPrev": 686,
+   "deaths": 233,
+   "deathsPrev": 261,
+   "deathRank": 31,
+   "injured": 591
+  },
+  {
+   "name": "Kannur",
+   "accidents": 1718,
+   "accidentsPrev": 1636,
+   "deaths": 125,
+   "deathsPrev": 117,
+   "deathRank": 46,
+   "injured": 1991
+  },
+  {
+   "name": "Kanpur",
+   "accidents": 1448,
+   "accidentsPrev": 1342,
+   "deaths": 560,
+   "deathsPrev": 638,
+   "deathRank": 8,
+   "injured": 1132
+  },
+  {
+   "name": "Kozhikode",
+   "accidents": 2357,
+   "accidentsPrev": 2194,
+   "deaths": 153,
+   "deathsPrev": 172,
+   "deathRank": 44,
+   "injured": 2487
+  },
+  {
+   "name": "Kochi",
+   "accidents": 3167,
+   "accidentsPrev": 2803,
+   "deaths": 172,
+   "deathsPrev": 177,
+   "deathRank": 40,
+   "injured": 3243
+  },
+  {
+   "name": "Kolkata",
+   "accidents": 1942,
+   "accidentsPrev": 1994,
+   "deaths": 191,
+   "deathsPrev": 159,
+   "deathRank": 37,
+   "injured": 1724
+  },
+  {
+   "name": "Kollam",
+   "accidents": 1984,
+   "accidentsPrev": 2136,
+   "deaths": 153,
+   "deathsPrev": 211,
+   "deathRank": 44,
+   "injured": 2180
+  },
+  {
+   "name": "Kota",
+   "accidents": 491,
+   "accidentsPrev": 592,
+   "deaths": 117,
+   "deathsPrev": 114,
+   "deathRank": 47,
+   "injured": 527
+  },
+  {
+   "name": "Lucknow",
+   "accidents": 1630,
+   "accidentsPrev": 1460,
+   "deaths": 576,
+   "deathsPrev": 568,
+   "deathRank": 7,
+   "injured": 1165
+  },
+  {
+   "name": "Ludhiana",
+   "accidents": 477,
+   "accidentsPrev": 504,
+   "deaths": 375,
+   "deathsPrev": 402,
+   "deathRank": 15,
+   "injured": 193
+  },
+  {
+   "name": "Madurai",
+   "accidents": 645,
+   "accidentsPrev": 768,
+   "deaths": 228,
+   "deathsPrev": 264,
+   "deathRank": 33,
+   "injured": 468
+  },
+  {
+   "name": "Mallapuram",
+   "accidents": 3483,
+   "accidentsPrev": 3253,
+   "deaths": 316,
+   "deathsPrev": 309,
+   "deathRank": 21,
+   "injured": 3864
+  },
+  {
+   "name": "Meerut",
+   "accidents": 911,
+   "accidentsPrev": 939,
+   "deaths": 390,
+   "deathsPrev": 395,
+   "deathRank": 13,
+   "injured": 931
+  },
+  {
+   "name": "Mumbai",
+   "accidents": 2604,
+   "accidentsPrev": 2533,
+   "deaths": 370,
+   "deathsPrev": 384,
+   "deathRank": 16,
+   "injured": 2722
+  },
+  {
+   "name": "Nagpur",
+   "accidents": 1255,
+   "accidentsPrev": 1213,
+   "deaths": 345,
+   "deathsPrev": 308,
+   "deathRank": 19,
+   "injured": 1281
+  },
+  {
+   "name": "Nashik",
+   "accidents": 512,
+   "accidentsPrev": 481,
+   "deaths": 197,
+   "deathsPrev": 208,
+   "deathRank": 36,
+   "injured": 444
+  },
+  {
+   "name": "Patna",
+   "accidents": 466,
+   "accidentsPrev": 322,
+   "deaths": 249,
+   "deathsPrev": 200,
+   "deathRank": 28,
+   "injured": 278
+  },
+  {
+   "name": "Pune",
+   "accidents": 1403,
+   "accidentsPrev": 1230,
+   "deaths": 345,
+   "deathsPrev": 351,
+   "deathRank": 19,
+   "injured": 1041
+  },
+  {
+   "name": "Raipur",
+   "accidents": 2079,
+   "accidentsPrev": 1961,
+   "deaths": 594,
+   "deathsPrev": 507,
+   "deathRank": 4,
+   "injured": 1495
+  },
+  {
+   "name": "Rajkot",
+   "accidents": 416,
+   "accidentsPrev": 494,
+   "deaths": 160,
+   "deathsPrev": 178,
+   "deathRank": 43,
+   "injured": 377
+  },
+  {
+   "name": "Srinagar",
+   "accidents": 441,
+   "accidentsPrev": 476,
+   "deaths": 55,
+   "deathsPrev": 56,
+   "deathRank": 50,
+   "injured": 516
+  },
+  {
+   "name": "Surat",
+   "accidents": 659,
+   "accidentsPrev": 650,
+   "deaths": 314,
+   "deathsPrev": 309,
+   "deathRank": 22,
+   "injured": 473
+  },
+  {
+   "name": "Thiruvananthapuram",
+   "accidents": 2292,
+   "accidentsPrev": 2213,
+   "deaths": 170,
+   "deathsPrev": 137,
+   "deathRank": 41,
+   "injured": 2377
+  },
+  {
+   "name": "Thrissur",
+   "accidents": 2411,
+   "accidentsPrev": 2613,
+   "deaths": 213,
+   "deathsPrev": 231,
+   "deathRank": 34,
+   "injured": 2761
+  },
+  {
+   "name": "Tiruchirappalli",
+   "accidents": 563,
+   "accidentsPrev": 619,
+   "deaths": 164,
+   "deathsPrev": 165,
+   "deathRank": 42,
+   "injured": 636
+  },
+  {
+   "name": "Vadodara",
+   "accidents": 557,
+   "accidentsPrev": 566,
+   "deaths": 183,
+   "deathsPrev": 199,
+   "deathRank": 39,
+   "injured": 432
+  },
+  {
+   "name": "Varanasi",
+   "accidents": 538,
+   "accidentsPrev": 558,
+   "deaths": 304,
+   "deathsPrev": 327,
+   "deathRank": 24,
+   "injured": 362
+  },
+  {
+   "name": "Vijayawada city",
+   "accidents": 1343,
+   "accidentsPrev": 1522,
+   "deaths": 430,
+   "deathsPrev": 373,
+   "deathRank": 11,
+   "injured": 1156
+  },
+  {
+   "name": "Visakhapatnam",
+   "accidents": 1283,
+   "accidentsPrev": 1293,
+   "deaths": 346,
+   "deathsPrev": 322,
+   "deathRank": 18,
+   "injured": 1158
+  }
+ ],
+ "timeOfDay": [
+  {
+   "slot": "6 am to 9 am",
+   "accidents": 49395
+  },
+  {
+   "slot": "9 am to noon",
+   "accidents": 68287
+  },
+  {
+   "slot": "Noon to 3 pm",
+   "accidents": 71386
+  },
+  {
+   "slot": "3 pm to 6 pm",
+   "accidents": 85010
+  },
+  {
+   "slot": "6 pm to 9 pm",
+   "accidents": 102897
+  },
+  {
+   "slot": "9 pm to midnight",
+   "accidents": 56215
+  },
+  {
+   "slot": "Midnight to 3 am",
+   "accidents": 25001
+  },
+  {
+   "slot": "3 am to 6 am",
+   "accidents": 23398
+  },
+  {
+   "slot": "Unknown",
+   "accidents": 6118
+  }
+ ],
+ "causes": [
+  {
+   "cause": "Over-speeding",
+   "accidents": 345024,
+   "deaths": 124522
+  },
+  {
+   "cause": "Drunk driving or drugs",
+   "accidents": 8270,
+   "deaths": 3204
+  },
+  {
+   "cause": "Wrong side or lane indiscipline",
+   "accidents": 22530,
+   "deaths": 8327
+  },
+  {
+   "cause": "Jumping a red light",
+   "accidents": 1559,
+   "deaths": 528
+  },
+  {
+   "cause": "Using a mobile phone",
+   "accidents": 4935,
+   "deaths": 2002
+  },
+  {
+   "cause": "Other causes",
+   "accidents": 105389,
+   "deaths": 38592
+  }
+ ],
+ "roadUsers": [
+  {
+   "user": "Pedestrians",
+   "deaths": 36526
+  },
+  {
+   "user": "Cyclists",
+   "deaths": 4161
+  },
+  {
+   "user": "Two-wheeler riders",
+   "deaths": 81780
+  },
+  {
+   "user": "Auto-rickshaw users",
+   "deaths": 5659
+  },
+  {
+   "user": "Car, taxi and van users",
+   "deaths": 21988
+  },
+  {
+   "user": "Truck users",
+   "deaths": 9687
+  },
+  {
+   "user": "Bus users",
+   "deaths": 3855
+  },
+  {
+   "user": "E-rickshaws and other non-motor",
+   "deaths": 1629
+  },
+  {
+   "user": "Others",
+   "deaths": 11890
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "india": {
+    "bounds": [[6.0, 68.0], [37.6, 97.6]],
+    "note": "Map, search and routes are limited to India."
+  },
+  "cities": [
+    { "id": "mumbai", "name": "Mumbai", "state": "Maharashtra", "center": [19.0760, 72.8777], "zoom": 12, "span": [0.24, 0.20] },
+    { "id": "delhi", "name": "Delhi", "state": "Delhi", "center": [28.6139, 77.2090], "zoom": 12, "span": [0.26, 0.30] },
+    { "id": "bengaluru", "name": "Bengaluru", "state": "Karnataka", "center": [12.9716, 77.5946], "zoom": 12, "span": [0.22, 0.24] },
+    { "id": "chennai", "name": "Chennai", "state": "Tamil Nadu", "center": [13.0827, 80.2707], "zoom": 12, "span": [0.22, 0.18] },
+    { "id": "kolkata", "name": "Kolkata", "state": "West Bengal", "center": [22.5726, 88.3639], "zoom": 12, "span": [0.20, 0.20] },
+    { "id": "hyderabad", "name": "Hyderabad", "state": "Telangana", "center": [17.3850, 78.4867], "zoom": 12, "span": [0.24, 0.26] },
+    { "id": "pune", "name": "Pune", "state": "Maharashtra", "center": [18.5204, 73.8567], "zoom": 12, "span": [0.20, 0.22] }
+  ]
+}

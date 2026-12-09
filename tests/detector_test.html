@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>TrafficIQ detector test</title>
+  <style>
+    body { font: 15px/1.5 system-ui, sans-serif; background: #22262B; color: #F4F6F3; padding: 24px; }
+    table { border-collapse: collapse; margin-top: 12px; }
+    td, th { border: 1px solid #4A515A; padding: 6px 10px; text-align: left; }
+    .pass { color: #3DBE7A; font-weight: 700; } .fail { color: #E5482F; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>Browser detector vs Python reference</h1>
+  <p>Runs the same model in the browser and compares vehicle counts with <code>reference_counts.json</code> (made by <code>tools/reference_counts.py</code>).</p>
+  <pre id="out">running</pre>
+  <table id="table" hidden><thead><tr><th>Photo</th><th>Browser counts</th><th>Python counts</th><th>Time</th><th>Level</th><th>Result</th></tr></thead><tbody></tbody></table>
+<script type="module">
+import { detect, summarise, loadModel } from '../assets/js/detector.js';
+const COCO = { car: 'car', twowheeler: 'motorcycle', bus: 'bus', truck: 'truck', bicycle: 'bicycle', person: 'person' };
+const ref = await fetch('reference_counts.json').then((r) => r.json());
+const out = {};
+let allPass = true;
+await loadModel((m) => { document.getElementById('out').textContent = m; });
+const rows = [];
+for (const f of Object.keys(ref)) {
+  const img = new Image(); img.src = f; await img.decode();
+  const r = await detect(img, img.naturalWidth, img.naturalHeight);
+  const s = summarise(r.boxes, img.naturalWidth, img.naturalHeight);
+  const mine = {};
+  for (const [k, v] of Object.entries(s.counts)) if (v) mine[COCO[k]] = v;
+  const same = JSON.stringify(Object.entries(mine).sort()) === JSON.stringify(Object.entries(ref[f]).sort());
+  allPass &&= same;
+  out[f] = { counts: s.counts, ms: r.ms, pcu: s.pcu, occ: +s.occupancy.toFixed(3), level: s.level.name, pass: same };
+  rows.push(`<tr><td>${f}</td><td>${JSON.stringify(mine)}</td><td>${JSON.stringify(ref[f])}</td><td>${r.ms} ms</td><td>${s.level.name}</td><td class="${same ? 'pass' : 'fail'}">${same ? 'Match' : 'Different'}</td></tr>`);
+}
+document.querySelector('#table tbody').innerHTML = rows.join('');
+document.getElementById('table').hidden = false;
+document.getElementById('out').textContent = (allPass ? 'All photos match. ' : 'Some photos differ. ') + JSON.stringify(out);
+</script>
+</body>
+</html>

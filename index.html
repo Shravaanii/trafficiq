@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TrafficIQ: live traffic, trip planner and road safety for Indian cities</title>
+  <meta name="description" content="Live traffic for Indian cities, a commute planner that knows today's jams, an AI traffic camera that runs on your phone, a challan fine checker and road-safety facts. Made for India.">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="TrafficIQ">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta property="og:title" content="TrafficIQ: traffic intelligence for Indian roads">
+  <meta property="og:description" content="Live jams and accidents, best time to leave, AI traffic camera, challan checker and road-safety facts for India.">
+  <meta property="og:image" content="https://shravaanii.github.io/trafficiq/docs/images/preview.png">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="splash" id="splash" aria-hidden="true">
+    <img src="assets/icons/icon.svg" alt="" width="112" height="112">
+    <p>TrafficIQ</p>
+  </div>
+
+  <nav class="sidebar" aria-label="Sections">
+    <a class="sidebar__brand" href="#live">
+      <img src="assets/icons/icon.svg" alt="" width="36" height="36">
+      <span><b>TrafficIQ</b><small>Indian roads, live</small></span>
+    </a>
+    <a href="#live" data-view="live"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5L9 2 3 4.5v17.5l6-2.5 6 2.5 6-2.5V2zM15 19.6l-6-2.5V4.4l6 2.5z"/></svg><span>Live traffic</span></a>
+    <a href="#plan" data-view="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 11.3l-9-9a1 1 0 0 0-1.4 0l-9 9a1 1 0 0 0 0 1.4l9 9a1 1 0 0 0 1.4 0l9-9a1 1 0 0 0 0-1.4zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5z"/></svg><span>Directions</span></a>
+    <a href="#camera" data-view="camera"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4V2H2v6h2zm16 0v4h2V2h-6v2zM4 20v-4H2v6h6v-2zm16 0h-4v2h6v-6h-2zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><span>AI Camera</span></a>
+    <a href="#challan" data-view="challan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5zM8 12v2h8v-2zm0 4v2h5v-2z"/></svg><span>Challan</span></a>
+    <a href="#safety" data-view="safety"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5zm-1.2 5v3.8H7v2.4h3.8V17h2.4v-3.8H17v-2.4h-3.8V7z"/></svg><span>Safety</span></a>
+    <p class="sidebar__head">Location</p>
+    <button type="button" class="sidebar__item js-city"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg><span class="js-cityname">Mumbai</span></button>
+    <div class="sidebar__foot">
+      <button type="button" class="pill js-status" aria-haspopup="dialog"><i></i><span>Demo</span></button>
+      <a href="#settings" data-view="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg><span>Settings</span></a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- ================= LIVE ================= -->
+    <section class="view view--map" id="view-live" data-view="live" aria-label="Live traffic">
+      <div class="map" id="liveMap" role="region" aria-label="Live traffic map"></div>
+
+      <div class="fabs" role="group" aria-label="Map controls">
+        <button type="button" class="fab" id="btnFlow" aria-pressed="true" aria-label="Traffic colours on roads" title="Traffic colours on roads">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm3 2.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0 5.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0 5.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></button>
+        <button type="button" class="fab" id="btnTheme" aria-pressed="true" aria-label="Dark map" title="Dark or light map">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.3A8 8 0 0 1 8.7 4 8 8 0 1 0 20 15.3z"/></svg></button>
+        <button type="button" class="fab" id="btnLocate" aria-label="Show where I am" title="Show where I am">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.5 2.9L13.4 21z"/></svg></button>
+        <button type="button" class="fab" id="btnRefresh" aria-label="Refresh traffic" title="Refresh traffic">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.4A8 8 0 1 0 20 12h-2a6 6 0 1 1-1.8-4.2L13 11h7V4z"/></svg></button>
+      </div>
+
+      <div class="legend" id="flowLegend" aria-label="Road colour key"><span>Moving</span><i></i><span>Stopped</span></div>
+
+      <aside class="sheet" id="livePanel" aria-label="Traffic list">
+        <div class="sheet__grab">
+          <span class="grabber" aria-hidden="true"></span>
+          <div class="sheet__head">
+            <button type="button" class="citybtn js-city" aria-haspopup="dialog">
+              <span id="liveTitle">Mumbai</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+            </button>
+            <span class="sheet__actions"><button type="button" class="pill js-status" aria-haspopup="dialog"><i></i><span>Demo</span></button><a class="roundbtn" href="#settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></a></span>
+          </div>
+          <p class="sheet__sub" id="liveUpdated">Loading…</p>
+        </div>
+        <div class="sheet__body">
+          <button type="button" class="notice js-demo js-key">
+            <strong>You're seeing sample traffic</strong>
+            <span>Tap to turn on live traffic with a free TomTom key.</span>
+          </button>
+          <div class="tiles" id="liveStones"></div>
+          <div class="chips" role="group" aria-label="Show only">
+            <button type="button" class="chip is-on" data-filter="all">All</button>
+            <button type="button" class="chip" data-filter="jam">Jams</button>
+            <button type="button" class="chip" data-filter="accident">Accidents</button>
+            <button type="button" class="chip" data-filter="closed">Closures</button>
+            <button type="button" class="chip" data-filter="works">Road works</button>
+          </div>
+          <ul class="list" id="incidentList" aria-live="polite"></ul>
+          <p class="footnote" id="liveFoot"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ================= PLAN ================= -->
+    <section class="view view--map" id="view-plan" data-view="plan" aria-label="Plan a trip" hidden>
+      <div class="map" id="planMap" role="region" aria-label="Route map"></div>
+
+      <aside class="sheet" id="planPanel" aria-label="Directions">
+        <div class="sheet__grab">
+          <span class="grabber" aria-hidden="true"></span>
+          <div class="sheet__head">
+            <h1 class="sheet__title">Directions</h1>
+            <span class="sheet__actions"><button type="button" class="pill js-status" aria-haspopup="dialog"><i></i><span>Demo</span></button><a class="roundbtn" href="#settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></a></span>
+          </div>
+        </div>
+        <div class="sheet__body">
+          <form class="tripform" id="tripForm" autocomplete="off">
+            <div class="group places">
+              <div class="place">
+                <span class="place__dot place__dot--a" aria-hidden="true"></span>
+                <label class="visually-hidden" for="fromInput">From</label>
+                <input id="fromInput" type="text" placeholder="From: area, landmark or address" role="combobox" aria-expanded="false" aria-controls="fromList" aria-autocomplete="list" enterkeyhint="search" required>
+                <button type="button" class="place__btn" id="useMyLoc" aria-label="Use my location" title="Use my location">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.5 2.9L13.4 21z"/></svg></button>
+                <ul class="suggest" id="fromList" role="listbox" hidden></ul>
+              </div>
+              <div class="place">
+                <span class="place__dot place__dot--b" aria-hidden="true"></span>
+                <label class="visually-hidden" for="toInput">To</label>
+                <input id="toInput" type="text" placeholder="To: office, station, airport" role="combobox" aria-expanded="false" aria-controls="toList" aria-autocomplete="list" enterkeyhint="search" required>
+                <button type="button" class="place__btn" id="swapBtn" aria-label="Swap start and destination" title="Swap">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3L3 7l4 4V8h7V6H7zm10 10v3h-7v2h7v3l4-4z" transform="rotate(90 12 12)"/></svg></button>
+                <ul class="suggest" id="toList" role="listbox" hidden></ul>
+              </div>
+            </div>
+
+            <div class="segmented" role="radiogroup" aria-label="Going by">
+              <label><input type="radio" name="mode" value="car" checked><span>Car</span></label>
+              <label><input type="radio" name="mode" value="twowheeler"><span>Two-wheeler</span></label>
+            </div>
+
+            <button class="btn btn--primary btn--block" type="submit" id="planBtn">Show routes</button>
+
+            <details class="group disclosure">
+              <summary>Fuel and cost settings</summary>
+              <div class="formrows">
+                <label class="formrow"><span>Fuel</span>
+                  <select id="fuelType"><option value="petrol">Petrol</option><option value="diesel">Diesel</option><option value="cng">CNG</option></select></label>
+                <label class="formrow"><span id="mileageLabel">Mileage (km per litre)</span>
+                  <input id="mileage" type="number" min="1" max="150" step="0.5" value="15" inputmode="decimal"></label>
+                <label class="formrow"><span id="priceLabel">Fuel price (₹ per litre)</span>
+                  <input id="fuelPrice" type="number" min="1" max="500" step="0.5" value="100" inputmode="decimal"></label>
+              </div>
+              <p class="footnote footnote--in">Set your vehicle and today's price in your city. Saved on this device.</p>
+            </details>
+          </form>
+
+          <button type="button" class="notice js-demo js-key">
+            <strong>No live traffic in demo mode</strong>
+            <span>Routes assume empty roads. Tap to add a free TomTom key.</span>
+          </button>
+
+          <div class="routes" id="routes" aria-live="polite"></div>
+
+          <div class="besttime" id="bestTime" hidden>
+            <div class="sectionhead">
+              <h2>Best time to leave</h2>
+              <button type="button" class="linkbtn" id="bestBtn">Check next 3 hours</button>
+            </div>
+            <div class="group group--pad">
+              <div class="besttime__strip" id="bestStrip"></div>
+              <p class="footnote footnote--in" id="bestNote"></p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ================= CAMERA ================= -->
+    <section class="view view--page" id="view-camera" data-view="camera" aria-labelledby="camTitle" hidden>
+      <header class="navbar"><span></span><span class="navbar__title">AI Camera</span><a class="roundbtn" href="#settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></a></header>
+      <div class="page page--split">
+        <div class="page__main">
+          <h1 class="largetitle" id="camTitle">AI Camera</h1>
+          <p class="lede">See how busy a road is. Everything runs on your phone and nothing is uploaded.</p>
+          <div class="stage" id="stage">
+            <canvas id="camCanvas" aria-label="Photo with detected vehicles"></canvas>
+            <video id="camVideo" playsinline muted hidden></video>
+            <div class="stage__empty" id="stageEmpty">
+              <svg class="stage__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4V2H2v6h2zm16 0v4h2V2h-6v2zM4 20v-4H2v6h6v-2zm16 0h-4v2h6v-6h-2zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
+              <p class="stage__lead">Point it at a road</p>
+              <p>Or try one of these photos</p>
+              <div class="samples" id="samples"></div>
+            </div>
+            <div class="stage__busy" id="stageBusy" hidden><span class="spinner"></span><span id="busyText">Loading…</span></div>
+          </div>
+          <div class="actions" role="group" aria-label="Choose a source">
+            <button type="button" class="action" id="cameraBtn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L7.2 6H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3.2L15 4zm3 4.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9z"/></svg>
+              <span>Camera</span></button>
+            <label class="action"><input type="file" id="photoInput" accept="image/*" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 13h16l-5-7-4 5-3-3z"/></svg>
+              <span>Photo</span></label>
+            <label class="action"><input type="file" id="videoInput" accept="video/*" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11a2 2 0 0 1 2 2v2.5l5-3v11l-5-3V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>
+              <span>Video</span></label>
+            <button type="button" class="action action--stop" id="stopBtn" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+              <span>Stop</span></button>
+          </div>
+        </div>
+
+        <div class="page__side">
+          <div class="verdict" id="verdict" data-tone="none">
+            <span class="verdict__label">Road status</span>
+            <strong class="verdict__value" id="verdictValue">Waiting for a photo</strong>
+            <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="tiles tiles--3" id="camStones"></div>
+          <h2 class="grouphead">Vehicles found</h2>
+          <ul class="group counts" id="camCounts"></ul>
+          <div class="group group--pad spark" id="sparkWrap" hidden>
+            <p class="footnote footnote--in">Vehicles in view, last minute</p>
+            <svg id="spark" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"></svg>
+          </div>
+          <h2 class="grouphead">About the numbers</h2>
+          <div class="group">
+            <details class="disclosure disclosure--row"><summary>PCU (passenger car units)</summary>
+              <p>Road engineers count a bus as 3 cars and a bike as half a car, because that is how much road each one takes. TrafficIQ uses the Indian Roads Congress values (IRC:86).</p></details>
+            <details class="disclosure disclosure--row"><summary>Road covered</summary>
+              <p>How much of the picture is filled by vehicles. It tells a packed road from an empty one better than a plain count.</p></details>
+            <details class="disclosure disclosure--row"><summary>What it can't do yet</summary>
+              <p>The model (YOLO11n) was trained on a world dataset with no auto-rickshaw class, so autos are counted as cars or trucks. Works best on a wide daytime view of the road from above.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHALLAN ================= -->
+    <section class="view view--page" id="view-challan" data-view="challan" aria-labelledby="chTitle" hidden>
+      <header class="navbar"><span></span><span class="navbar__title">Challan</span><a class="roundbtn" href="#settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></a></header>
+      <div class="page page--split">
+        <div class="page__main">
+          <h1 class="largetitle" id="chTitle">Challan</h1>
+          <p class="lede">Tick what happened to see the fine.</p>
+
+          <div class="segmented" role="radiogroup" aria-label="Vehicle">
+            <label><input type="radio" name="veh" value="twowheeler" checked><span>Two-wheeler</span></label>
+            <label><input type="radio" name="veh" value="car"><span>Car</span></label>
+            <label><input type="radio" name="veh" value="heavy"><span>Bus or truck</span></label>
+          </div>
+          <div class="group">
+            <label class="formrow"><span>Rules</span>
+              <select id="rulesSelect"><option value="central">All India (MV Act)</option><option value="delhi">Delhi Traffic Police</option></select></label>
+            <label class="formrow formrow--switch"><span>Caught for this before</span>
+              <input type="checkbox" id="repeatToggle" class="switch" role="switch"></label>
+          </div>
+
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 0 1 5.6 11.2l5 5-1.4 1.4-5-5A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg>
+            <span class="visually-hidden">Search offences</span>
+            <input type="search" id="offenceSearch" placeholder="Search: helmet, signal, parking">
+          </label>
+          <ul class="group offences" id="offenceList"></ul>
+        </div>
+
+        <aside class="page__side" aria-live="polite">
+          <div class="total" id="totalBox">
+            <p class="total__label">Estimated fine</p>
+            <p class="total__value" id="totalValue">₹0</p>
+            <p class="total__sub" id="totalSub">Tick the offences.</p>
+            <ul class="total__lines" id="totalLines"></ul>
+          </div>
+          <a class="btn btn--primary btn--block" href="https://echallan.parivahan.gov.in/" target="_blank" rel="noopener">Check pending challans on Parivahan</a>
+          <h2 class="grouphead">Good to know</h2>
+          <ul class="group notes" id="challanNotes"></ul>
+          <p class="footnote" id="challanSources"></p>
+        </aside>
+      </div>
+      <button type="button" class="totalbar" id="totalBar" hidden>
+        <span><small>Estimated fine</small><b id="totalBarValue">₹0</b></span>
+        <span class="totalbar__more">Details</span>
+      </button>
+    </section>
+
+    <!-- ================= SAFETY ================= -->
+    <section class="view view--page" id="view-safety" data-view="safety" aria-labelledby="sfTitle" hidden>
+      <header class="navbar"><span></span><span class="navbar__title">Safety</span><a class="roundbtn" href="#settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></a></header>
+      <div class="page">
+        <h1 class="largetitle" id="sfTitle">Safety</h1>
+        <h2 class="grouphead">In an emergency</h2>
+        <div class="sos" id="sos" aria-label="Emergency numbers"></div>
+
+        <div class="hero">
+          <p class="hero__big" id="sfHero">Every day, about 470 people die on Indian roads.</p>
+          <p class="hero__sub" id="sfMeta"></p>
+        </div>
+        <div class="tiles tiles--4" id="sfStones"></div>
+
+        <div class="sectionhead"><h2>Are roads getting safer?</h2></div>
+        <div class="group group--pad">
+          <div class="segmented segmented--in" role="radiogroup" aria-label="Show">
+            <label><input type="radio" name="trendMetric" value="deaths" checked><span>Deaths</span></label>
+            <label><input type="radio" name="trendMetric" value="accidents"><span>Accidents</span></label>
+            <label><input type="radio" name="trendMetric" value="severity"><span>Deaths per 100</span></label>
+          </div>
+          <div class="trend" id="trendChart" role="img"></div>
+          <p class="footnote footnote--in" id="trendNote"></p>
+        </div>
+
+        <div class="sectionhead"><h2>Your state</h2></div>
+        <div class="group">
+          <label class="formrow"><span>State or UT</span><select id="stateSelect"></select></label>
+        </div>
+        <div class="statecard" id="stateCard"></div>
+
+        <div class="sectionhead">
+          <h2>All states</h2>
+        </div>
+        <div class="segmented" role="radiogroup" aria-label="Rank states by">
+          <label><input type="radio" name="stateSort" value="deaths" checked><span>Most deaths</span></label>
+          <label><input type="radio" name="stateSort" value="accidents"><span>Most accidents</span></label>
+          <label><input type="radio" name="stateSort" value="severity"><span>Deadliest crashes</span></label>
+        </div>
+        <ol class="group ranklist" id="stateList"></ol>
+        <button type="button" class="linkbtn morebtn" id="stateMore">Show all states and UTs</button>
+
+        <div class="sectionhead"><h2>Big cities</h2></div>
+        <ul class="group ranklist" id="cityList2"></ul>
+        <p class="footnote" id="cityNote"></p>
+
+        <div class="sfgrid">
+          <div><div class="sectionhead"><h2>When crashes happen</h2></div><div class="group group--pad"><div class="hours" id="hourChart" role="img"></div><p class="footnote footnote--in" id="hourNote"></p></div></div>
+          <div><div class="sectionhead"><h2>Why people die</h2></div><div class="group group--pad bars" id="causeBars"></div></div>
+          <div><div class="sectionhead"><h2>Who gets killed</h2></div><div class="group group--pad bars" id="userBars"></div></div>
+          <div><div class="sectionhead"><h2>What the numbers say</h2></div><ul class="group facts" id="facts"></ul></div>
+        </div>
+
+        <div class="sectionhead"><h2>Stay safe</h2></div>
+        <div class="tips" id="tips"></div>
+
+        <div class="samaritan">
+          <h2>Stopped to help? You're protected.</h2>
+          <p id="samaritanText"></p>
+          <a class="btn btn--light" href="#live" id="seeAccidents">See accidents reported now</a>
+        </div>
+        <p class="footnote" id="sfSource"></p>
+      </div>
+    </section>
+  </main>
+
+  <section class="push" id="push" hidden aria-labelledby="pushTitle">
+    <header class="pushbar">
+      <button type="button" class="back" id="pushBack"><svg viewBox="0 0 12 20" aria-hidden="true"><path d="M10 2L2 10l8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="pushBackLabel">Back</span></button>
+      <span class="pushbar__title" id="pushTitle"></span>
+      <span></span>
+    </header>
+    <div class="push__body" id="pushBody"></div>
+  </section>
+
+  <nav class="tabbar" aria-label="Sections">
+    <a href="#live" data-view="live"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5L9 2 3 4.5v17.5l6-2.5 6 2.5 6-2.5V2zM15 19.6l-6-2.5V4.4l6 2.5z"/></svg><span>Live</span></a>
+    <a href="#plan" data-view="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 11.3l-9-9a1 1 0 0 0-1.4 0l-9 9a1 1 0 0 0 0 1.4l9 9a1 1 0 0 0 1.4 0l9-9a1 1 0 0 0 0-1.4zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5z"/></svg><span>Directions</span></a>
+    <a href="#camera" data-view="camera"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4V2H2v6h2zm16 0v4h2V2h-6v2zM4 20v-4H2v6h6v-2zm16 0h-4v2h6v-6h-2zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><span>AI Camera</span></a>
+    <a href="#challan" data-view="challan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5zM8 12v2h8v-2zm0 4v2h5v-2z"/></svg><span>Challan</span></a>
+    <a href="#safety" data-view="safety"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5zm-1.2 5v3.8H7v2.4h3.8V17h2.4v-3.8H17v-2.4h-3.8V7z"/></svg><span>Safety</span></a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <dialog class="modal" id="cityDialog" aria-labelledby="cityDlgTitle">
+    <div class="modal__bar"><span class="grabber" aria-hidden="true"></span>
+      <h2 id="cityDlgTitle">Choose a city</h2>
+      <button type="button" class="linkbtn" data-close>Done</button></div>
+    <ul class="group citylist" id="cityList"></ul>
+    <p class="footnote">Pan the map anywhere in India and tap "Show traffic here" to check other places.</p>
+  </dialog>
+
+  <dialog class="modal" id="keyDialog" aria-labelledby="keyTitle">
+    <form method="dialog" id="keyForm">
+      <div class="modal__bar"><span class="grabber" aria-hidden="true"></span>
+        <button type="button" class="linkbtn" id="keyCancel">Cancel</button>
+        <h2 id="keyTitle">Live traffic</h2>
+        <button type="submit" class="linkbtn linkbtn--bold" id="keySave">Save</button></div>
+      <p class="modal__text" id="keyState"></p>
+      <ol class="group steps">
+        <li>Open <a href="https://my.tomtom.com" target="_blank" rel="noopener">my.tomtom.com</a> and make a free account. No card needed.</li>
+        <li>Open <b>API &amp; SDK Keys</b> and copy your key.</li>
+        <li>Paste it below. It's saved only on this device.</li>
+      </ol>
+      <div class="group"><label class="formrow formrow--stack"><span>TomTom API key</span>
+        <input id="keyInput" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Paste your key"></label></div>
+      <p class="keyerr" id="keyErr" role="alert"></p>
+      <button type="button" class="btn btn--danger btn--block" id="keyRemove">Remove my key</button>
+      <p class="footnote">Free plan: 50,000 map tiles and 2,500 traffic or route requests a day.</p>
+    </form>
+  </dialog>
+
+  <script src="assets/vendor/leaflet/leaflet.js" defer></script>
+  <script type="module" src="assets/js/app.js"></script>
+  <noscript><p class="noscript">TrafficIQ needs JavaScript to show maps and traffic.</p></noscript>
+</body>
+</html>

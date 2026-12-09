@@ -1,0 +1,776 @@
+{
+  "updated": "2026-12",
+  "sources": {
+    "central": {
+      "name": "Motor Vehicles (Amendment) Act, 2019 — penalty table released by the Government of India (PIB, 31 July 2019)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1580971"
+    },
+    "delhi": {
+      "name": "Delhi Traffic Police — notice of offences and fines",
+      "url": "https://traffic.delhipolice.gov.in/en/node/24"
+    },
+    "check": {
+      "name": "Parivahan e-Challan — check or pay a challan with your vehicle or DL number",
+      "url": "https://echallan.parivahan.gov.in/"
+    }
+  },
+  "notes": [
+    "The central Act sets the amounts. Many states have notified their own amounts for some offences, so the fine in your state can be lower or higher.",
+    "'Court' means the police send the case to court and the judge decides the amount.",
+    "Some offences can also lead to licence suspension or jail. This tool only shows the money part."
+  ],
+  "offences": [
+    {
+      "id": "helmet",
+      "name": "Riding without a helmet",
+      "section": "194D",
+      "vehicles": [
+        "twowheeler"
+      ],
+      "central": {
+        "first": [
+          1000,
+          1000
+        ],
+        "repeat": [
+          1000,
+          1000
+        ],
+        "extra": "Licence can be disqualified for 3 months"
+      },
+      "delhi": {
+        "first": [
+          1000,
+          1000
+        ],
+        "repeat": [
+          1000,
+          1000
+        ]
+      }
+    },
+    {
+      "id": "helmet-strap",
+      "name": "Helmet without strap or a damaged helmet",
+      "section": "194D",
+      "vehicles": [
+        "twowheeler"
+      ],
+      "central": {
+        "first": [
+          1000,
+          1000
+        ],
+        "repeat": [
+          1000,
+          1000
+        ]
+      },
+      "delhi": {
+        "first": [
+          1000,
+          1000
+        ],
+        "repeat": [
+          1000,
+          1000
+        ]
+      }
+    },
+    {
+      "id": "triple",
+      "name": "Three people on a two-wheeler",
+      "section": "194C",
+      "vehicles": [
+        "twowheeler"
+      ],
+      "central": {
+        "first": [
+          2000,
+          2000
+        ],
+        "repeat": [
+          2000,
+          2000
+        ],
+        "extra": "Licence can be disqualified for 3 months"
+      },
+      "delhi": {
+        "first": [
+          1000,
+          1000
+        ],
+        "repeat": [
+          1000,
+          1000
+        ]
+      }
+    },
+    {
+      "id": "seatbelt",
+      "name": "Not wearing a seat belt",
+      "section": "194B",
+      "vehicles": [
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          1000,
+          1000
+        ],
+        "repeat": [
+          1000,
+          1000
+        ]
+      },
+      "delhi": {
+        "first": [
+          1000,
+          1000
+        ],
+        "repeat": [
+          1000,
+          1000
+        ]
+      }
+    },
+    {
+      "id": "phone",
+      "name": "Using a phone in your hand while driving",
+      "section": "184",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          1000,
+          5000
+        ],
+        "repeat": [
+          null,
+          10000
+        ]
+      },
+      "delhi": {
+        "first": [
+          5000,
+          5000
+        ],
+        "repeat": [
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "id": "redlight",
+      "name": "Jumping a red light",
+      "section": "184",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          1000,
+          5000
+        ],
+        "repeat": [
+          null,
+          10000
+        ]
+      },
+      "delhi": {
+        "court": true
+      }
+    },
+    {
+      "id": "wrongside",
+      "name": "Driving on the wrong side",
+      "section": "184",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          1000,
+          5000
+        ],
+        "repeat": [
+          null,
+          10000
+        ]
+      },
+      "delhi": {
+        "court": true
+      }
+    },
+    {
+      "id": "dangerous",
+      "name": "Dangerous or rash driving",
+      "section": "184",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          1000,
+          5000
+        ],
+        "repeat": [
+          null,
+          10000
+        ]
+      },
+      "delhi": {
+        "court": true
+      }
+    },
+    {
+      "id": "speed-light",
+      "name": "Over-speeding (two-wheeler or car)",
+      "section": "183",
+      "vehicles": [
+        "twowheeler",
+        "car"
+      ],
+      "central": {
+        "first": [
+          1000,
+          2000
+        ],
+        "repeat": [
+          1000,
+          2000
+        ]
+      },
+      "delhi": {
+        "first": [
+          2000,
+          2000
+        ],
+        "repeat": [
+          2000,
+          2000
+        ]
+      }
+    },
+    {
+      "id": "speed-heavy",
+      "name": "Over-speeding (bus, truck or medium vehicle)",
+      "section": "183",
+      "vehicles": [
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          2000,
+          4000
+        ],
+        "repeat": [
+          2000,
+          4000
+        ]
+      },
+      "delhi": {
+        "first": [
+          4000,
+          4000
+        ],
+        "repeat": [
+          4000,
+          4000
+        ]
+      }
+    },
+    {
+      "id": "racing",
+      "name": "Racing or speed trials on public roads",
+      "section": "189",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          5000,
+          5000
+        ],
+        "repeat": [
+          10000,
+          10000
+        ]
+      },
+      "delhi": null
+    },
+    {
+      "id": "drunk",
+      "name": "Drunk driving",
+      "section": "185",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          10000,
+          10000
+        ],
+        "repeat": [
+          15000,
+          15000
+        ],
+        "extra": "Can also mean jail"
+      },
+      "delhi": {
+        "court": true
+      }
+    },
+    {
+      "id": "nolicence",
+      "name": "Driving without a licence",
+      "section": "181",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          5000,
+          5000
+        ],
+        "repeat": [
+          5000,
+          5000
+        ]
+      },
+      "delhi": {
+        "first": [
+          5000,
+          5000
+        ],
+        "repeat": [
+          5000,
+          5000
+        ]
+      }
+    },
+    {
+      "id": "disqualified",
+      "name": "Driving while your licence is disqualified",
+      "section": "182",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          10000,
+          10000
+        ],
+        "repeat": [
+          10000,
+          10000
+        ]
+      },
+      "delhi": null
+    },
+    {
+      "id": "noinsurance",
+      "name": "Driving without insurance",
+      "section": "196",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          2000,
+          2000
+        ],
+        "repeat": [
+          4000,
+          4000
+        ]
+      },
+      "delhi": {
+        "first": [
+          2000,
+          2000
+        ],
+        "repeat": [
+          4000,
+          4000
+        ]
+      }
+    },
+    {
+      "id": "norc",
+      "name": "Driving without registration (RC)",
+      "section": "192",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          5000,
+          5000
+        ],
+        "repeat": [
+          10000,
+          10000
+        ]
+      },
+      "delhi": {
+        "first": [
+          5000,
+          5000
+        ],
+        "repeat": [
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "id": "nopuc",
+      "name": "No valid pollution (PUC) certificate",
+      "section": "190(2)",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": null,
+      "delhi": {
+        "first": [
+          10000,
+          10000
+        ],
+        "repeat": [
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "id": "emergency",
+      "name": "Not giving way to an ambulance or fire engine",
+      "section": "194E",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          10000,
+          10000
+        ],
+        "repeat": [
+          10000,
+          10000
+        ]
+      },
+      "delhi": {
+        "first": [
+          10000,
+          10000
+        ],
+        "repeat": [
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "id": "silencezone",
+      "name": "Honking in a no-honking or silence zone",
+      "section": "194F",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": null,
+      "delhi": {
+        "first": [
+          1000,
+          1000
+        ],
+        "repeat": [
+          2000,
+          2000
+        ]
+      }
+    },
+    {
+      "id": "pressurehorn",
+      "name": "Pressure horn fitted",
+      "section": "192",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": null,
+      "delhi": {
+        "first": [
+          5000,
+          5000
+        ],
+        "repeat": [
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "id": "parking",
+      "name": "Wrong or obstructive parking",
+      "section": "177",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          500,
+          500
+        ],
+        "repeat": [
+          1500,
+          1500
+        ]
+      },
+      "delhi": {
+        "first": [
+          500,
+          500
+        ],
+        "repeat": [
+          1500,
+          1500
+        ]
+      }
+    },
+    {
+      "id": "stopline",
+      "name": "Crossing the stop line at a signal",
+      "section": "177",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          500,
+          500
+        ],
+        "repeat": [
+          1500,
+          1500
+        ]
+      },
+      "delhi": {
+        "first": [
+          500,
+          500
+        ],
+        "repeat": [
+          1500,
+          1500
+        ]
+      }
+    },
+    {
+      "id": "smoke",
+      "name": "Vehicle giving out too much smoke",
+      "section": "177",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          500,
+          500
+        ],
+        "repeat": [
+          1500,
+          1500
+        ]
+      },
+      "delhi": {
+        "first": [
+          500,
+          500
+        ],
+        "repeat": [
+          1500,
+          1500
+        ]
+      }
+    },
+    {
+      "id": "toplight",
+      "name": "Unauthorised top light or beacon",
+      "section": "177",
+      "vehicles": [
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          500,
+          500
+        ],
+        "repeat": [
+          1500,
+          1500
+        ]
+      },
+      "delhi": {
+        "first": [
+          500,
+          500
+        ],
+        "repeat": [
+          1500,
+          1500
+        ]
+      }
+    },
+    {
+      "id": "disobey",
+      "name": "Not following an officer's order",
+      "section": "179",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          2000,
+          2000
+        ],
+        "repeat": [
+          2000,
+          2000
+        ]
+      },
+      "delhi": null
+    },
+    {
+      "id": "passengers",
+      "name": "Carrying extra passengers",
+      "section": "194A",
+      "vehicles": [
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          0,
+          0
+        ],
+        "repeat": [
+          0,
+          0
+        ],
+        "perUnit": {
+          "amount": 200,
+          "unit": "extra passenger"
+        }
+      },
+      "delhi": null
+    },
+    {
+      "id": "overload",
+      "name": "Overloading a goods vehicle",
+      "section": "194",
+      "vehicles": [
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          20000,
+          20000
+        ],
+        "repeat": [
+          20000,
+          20000
+        ],
+        "perUnit": {
+          "amount": 2000,
+          "unit": "extra tonne"
+        }
+      },
+      "delhi": null
+    },
+    {
+      "id": "juvenile",
+      "name": "A minor (under 18) driving",
+      "section": "199A",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          25000,
+          25000
+        ],
+        "repeat": [
+          25000,
+          25000
+        ],
+        "extra": "The parent or owner can face up to 3 years in jail"
+      },
+      "delhi": {
+        "court": true
+      }
+    },
+    {
+      "id": "general",
+      "name": "Any other offence with no set fine",
+      "section": "177",
+      "vehicles": [
+        "twowheeler",
+        "car",
+        "heavy"
+      ],
+      "central": {
+        "first": [
+          500,
+          500
+        ],
+        "repeat": [
+          1500,
+          1500
+        ]
+      },
+      "delhi": null
+    }
+  ]
+}

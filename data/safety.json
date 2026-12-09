@@ -1,0 +1,89 @@
+{
+  "factsYear": 2024,
+  "facts": [
+    {
+      "value": "70.3%",
+      "label": "of deaths involved over-speeding",
+      "detail": "Speed was a factor in 1,24,522 deaths, far more than any other cause."
+    },
+    {
+      "value": "54,122",
+      "label": "people died without a helmet",
+      "detail": "39,470 were riders and 14,652 were pillion passengers."
+    },
+    {
+      "value": "14,466",
+      "label": "people died without a seat belt",
+      "detail": "7,489 drivers and 6,977 passengers. Rear seats need belts too."
+    },
+    {
+      "value": "66.1%",
+      "label": "of the people killed were 18 to 45",
+      "detail": "Road crashes hit young, working-age people the hardest."
+    },
+    {
+      "value": "36.6%",
+      "label": "of deaths were on National Highways",
+      "detail": "64,772 deaths, though National Highways had 31.0% of accidents."
+    },
+    {
+      "value": "70.8%",
+      "label": "of deaths happened in rural areas",
+      "detail": "1,25,422 people. Faster roads and late medical help make rural crashes deadlier."
+    }
+  ],
+  "focusCities": [
+    "Delhi",
+    "Mumbai",
+    "Bengaluru",
+    "Chennai",
+    "Kolkata",
+    "Hyderabad",
+    "Pune"
+  ],
+  "cityStateMap": {
+    "mumbai": "Maharashtra",
+    "pune": "Maharashtra",
+    "delhi": "Delhi",
+    "bengaluru": "Karnataka",
+    "chennai": "Tamil Nadu",
+    "kolkata": "West Bengal",
+    "hyderabad": "Telangana"
+  },
+  "emergency": [
+    {
+      "number": "112",
+      "name": "All emergencies",
+      "detail": "Police, fire and ambulance, anywhere in India"
+    },
+    {
+      "number": "108",
+      "name": "Ambulance",
+      "detail": "Free emergency ambulance in most states"
+    },
+    {
+      "number": "1033",
+      "name": "National Highway helpline",
+      "detail": "Accidents, breakdowns and help on National Highways"
+    }
+  ],
+  "goodSamaritan": "If you help someone hurt in a road accident, the law protects you (Section 134A, Motor Vehicles Act). You do not have to give your name, and you cannot be held responsible for trying to help.",
+  "tips": [
+    {
+      "title": "Slow down",
+      "text": "Over-speeding is linked to seven out of ten road deaths. Keeping to the limit is the biggest single thing you can do."
+    },
+    {
+      "title": "Helmet on, strap clipped",
+      "text": "Almost half of the people killed were on two-wheelers. An unclipped helmet comes off in a fall."
+    },
+    {
+      "title": "Seat belt in every seat",
+      "text": "Rear passengers need belts too. In a crash, an unbelted rear passenger hits the people in front."
+    },
+    {
+      "title": "Extra care after 6 pm",
+      "text": "6 pm to 9 pm is the most dangerous time of day: more than one in five crashes happens then."
+    }
+  ]
+}

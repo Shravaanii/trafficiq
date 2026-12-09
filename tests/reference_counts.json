@@ -1,0 +1,24 @@
+{
+  "bus.jpg": {
+    "bus": 1,
+    "person": 4
+  },
+  "traffic1.jpg": {
+    "bus": 4,
+    "car": 23,
+    "person": 1
+  },
+  "traffic2.jpg": {
+    "car": 26,
+    "person": 6,
+    "bus": 1,
+    "truck": 1,
+    "motorcycle": 1
+  },
+  "traffic3.jpg": {
+    "person": 2,
+    "motorcycle": 3,
+    "car": 1,
+    "truck": 2
+  }
+}

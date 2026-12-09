@@ -1,0 +1,17 @@
+{
+  "name": "TrafficIQ",
+  "short_name": "TrafficIQ",
+  "description": "Live traffic, trip planner, AI traffic camera, challan check and road safety for Indian roads.",
+  "start_url": "./#live",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "en-IN",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
